@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.nav{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background-color: blue;
+    transform: scaleY(0);
+    display: none;
+}
+
+.nav__on{
+    transform: scaleY(1);
+    display: block;
+}
+
+section{
+    background-color: skyblue;
+    padding: 10px;
+    width: 100%;
+    color: white;
+}
+.ex1__grid{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    gap: 10px;
+}
+.ex1__grid > div{
+    background-color: darkcyan;
+    padding: 10px;
+    text-align: center;
+}
+.ex2__grid{
+    display: grid;
+    grid-template-columns: 120px 1fr 2fr;
+    gap: 10px;
+    grid-template-rows: 80px 100px ;
+}
+.ex2__grid > div{
+    background-color: rgb(111, 0, 139);
+    padding: 10px;
+    text-align: center;
+}
+.ex3__grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.ex3__grid > div{
+    background-color: yellow;
+    padding: 10px;
+    text-align: center;
+}
+.ex4__grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(100px, 1fr));
+    gap: 10px;
+}
+.ex4__grid > div{
+    background-color: blue;
+    padding: 10px;
+    text-align: center;
+}
+.ex5__grid{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.ex5__grid > .auto{
+    display: grid;
+    gap: 10px;
+    border: 1px dashed black;
+    width: 800px;
+}
+.autofill{
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+.autofill > div{
+    background-color: chocolate;
+    padding: 10px;
+    text-align: center;
+}
+.autofit{
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+.autofit > div{
+    background-color: chocolate;
+    padding: 10px;
+    text-align: center;
+}
+.ex6__grid{
+    display: grid;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.ex6__grid > .auto{
+    display: grid;
+    
+    background-color: aqua;
+    width: 800px;
+}
+.row__gap{
+    grid-template-columns: repeat(3, 100px);
+    row-gap: 30px;
+}
+.column__gap{
+    grid-template-columns: repeat(3, 100px);
+    column-gap: 30px;
+}
+.ex6__grid > .auto > div{
+    background-color: bisque;
+    padding: 10px;
+}
